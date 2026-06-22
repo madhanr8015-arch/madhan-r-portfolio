@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhan R | ECE Student & Developer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">MR</a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">HOME<span class="dot"></span></a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#projects">WORK</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+        <ul>
+            <li><a href="#hero">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">WORK</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section-padding">
+        <div class="hero-grid">
+            <!-- Left Side: Text Content -->
+            <div class="hero-content fade-in-left">
+                <p class="greeting">HELLO, I'M</p>
+                <h1 class="name">
+                    <span class="first-name">MADHAN</span>
+                    <span class="last-name">R</span>
+                </h1>
+                
+                <div class="title-wrap">
+                    <span class="line"></span>
+                    <h3 class="title">ECE STUDENT & TECH DEVELOPER</h3>
+                </div>
+
+                <p class="description">
+                    I design and build digital experiences that are user-focused, visually appealing, and performance driven. Passionate about problem-solving and modern technologies.
+                </p>
+
+                <div class="actions">
+                    <a href="#projects" class="btn btn-primary">VIEW MY WORK <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="#contact" class="btn btn-outline">CONTACT ME <i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Side: Image and Shapes -->
+            <div class="hero-visuals fade-in-right">
+                <!-- Dotted pattern top right -->
+                <div class="dots-pattern"></div>
+                
+                <!-- Arch Image Container -->
+                <div class="arch-container" style="background-color: var(--border-color); border: 2px solid var(--border-color); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <img src="./assest/image 11.png" alt="Madhan R" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="placeholder-icon" style="display:none;">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+
+
+
+                <!-- Floating Location Badge -->
+                <div class="location-badge shadow-sm">
+                    <div class="icon-wrap">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div class="text-wrap">
+                        <span class="label">BASED IN</span>
+                        <span class="value blink-soft">Namakkal, Tamilnadu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard / What I Do Card overlapping bottom -->
+        <div class="dashboard-card shadow-lg fade-in-up">
+            <div class="dashboard-side">
+                <p>WHAT I DO</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fa-solid fa-code icon-tan"></i>
+                    <h4>PROGRAMMING</h4>
+                    <p>Building efficient logic and structures using Java, C++, and Python.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fa-solid fa-lightbulb icon-tan"></i>
+                    <h4>PROBLEM SOLVING</h4>
+                    <p>Creating seamless solutions to complex technical challenges.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fa-solid fa-mobile-screen icon-tan"></i>
+                    <h4>APP DEVELOPMENT</h4>
+                    <p>Designing intuitive and engaging mobile experiences.</p>
+                </div>
+            </div>
+
+            <div class="connect-section">
+                <h4>LET'S CONNECT</h4>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/madhan-r-642005301" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/madhanr8015-arch" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:madhan.r8015@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The rest of the sections (About, Skills, Projects, Education, Contact) need to be restyled slightly to match the light theme -->
+    
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="section-header fade-in">
+            <h2>About <span class="text-tan">Me</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-content fade-in-left">
+                <p>I am an Electronics and Communication Engineering student with a strong passion for Software Development, Mobile Application Development, and Emerging Technologies.</p>
+                <p>Skilled in C, Java, Python, and Flutter, I enjoy building innovative solutions that solve real-world problems. Through projects, internships, certifications, and hackathons, I continuously enhance my technical expertise and practical knowledge.</p>
+                <p>I am committed to lifelong learning and aspire to contribute as a Software Engineer by developing impactful and user-focused technology solutions.</p>
+            </div>
+            
+            <div class="about-stats fade-in-right">
+                <div class="stat-card">
+                    <h3>3+</h3>
+                    <p>Projects</p>
+                </div>
+                <div class="stat-card">
+                    <h3>5+</h3>
+                    <p>Tech Skills</p>
+                </div>
+                <div class="stat-card">
+                    <h3>9+</h3>
+                    <p>Certifications</p>
+                </div>
+                <div class="stat-card">
+                    <h3>2+</h3>
+                    <p>Internships</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="skills section-padding bg-light-alt">
+        <div class="section-header fade-in">
+            <h2>Technical <span class="text-tan">Skills</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="skills-wrapper fade-in-up">
+            <div class="skill-category card">
+                <h3>Programming Languages</h3>
+                <div class="skill-tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">VHDL</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Web & App Development</span>
+                </div>
+            </div>
+            <div class="skill-category card">
+                <h3>Tools & Platforms</h3>
+                <div class="skill-tags">
+                    <span class="tag">GitHub</span>
+                    <span class="tag">HackerRank</span>
+                    <span class="tag">MATLAB</span>
+                    <span class="tag">Proteus</span>
+                    <span class="tag">Eagle</span>
+                    <span class="tag">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Internships Section -->
+    <section id="internships" class="internships section-padding bg-light-alt">
+        <div class="section-header fade-in">
+            <h2>MY <span class="text-tan">INTERNSHIPS</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="internships-grid">
+            <!-- VLSI Internship Card -->
+            <div class="internship-card card fade-in-up">
+                <button class="details-btn" onclick="openSidePanel(this)"><i class="fa-solid fa-info-circle"></i> Details</button>
+                <h3>VLSI Design Intern</h3>
+                <p class="internship-meta">EDU TANTR | August 2025 - November 2025</p>
+                <p class="internship-desc">Designed and implemented digital logic circuits using fundamental logic gates. Developed and simulated combinational and sequential circuits using EDA tools such as QuestaSim/ModelSim. Gained hands-on experience in VLSI design flow, circuit verification, functional validation, and digital hardware implementation while strengthening knowledge in RTL design and logic optimization.</p>
+                <div class="tech-tags">
+                    <span>VLSI Design</span><span>Digital Logic Design</span><span>Circuit Simulation</span><span>RTL Design</span><span>Verification</span>
+                </div>
+                
+                <!-- Hidden Details Data -->
+                <div class="side-panel-data" style="display: none;">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">💼 VLSI Design & FPGA Programming Internship</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 15px;"><strong>EDU TANTR | August 2025 - November 2025</strong></p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Overview</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">During my VLSI Design Internship, I gained practical experience in digital circuit design, simulation, and FPGA programming using industry-standard tools. The internship provided valuable exposure to the fundamentals of VLSI design and hardware implementation.</p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Experience & Contributions</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">I utilized Proteus software for designing and simulating various digital circuits, allowing me to analyze circuit behavior and verify functionality before implementation. For programming and implementing digital logic designs, I worked with Altera Quartus, where I developed, compiled, and tested hardware designs for FPGA-based applications.</p>
+                    
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Throughout the internship, I successfully designed and simulated multiple digital circuits, gaining hands-on experience in digital electronics, logic design, circuit analysis, and hardware debugging. This practical exposure helped strengthen my understanding of VLSI concepts and digital system design methodologies.</p>
+                    
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">As part of the internship, I also completed a project that involved applying VLSI design principles and FPGA programming techniques to develop a functional hardware solution. The project enhanced my technical expertise and provided real-world experience in the design, implementation, and testing of digital systems.</p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Technologies & Tools Used</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 1.6; margin-bottom: 15px;">
+                        <li style="margin-bottom: 10px;"><strong>🛠️ Proteus</strong> <br>Circuit Design and Simulation</li>
+                        <li style="margin-bottom: 10px;"><strong>⚙️ Altera Quartus</strong> <br>FPGA Programming and Hardware Implementation</li>
+                    </ul>
+
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Internship Impact</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">This internship strengthened my practical knowledge of VLSI design and digital systems while providing hands-on experience with professional design and programming tools. It enhanced my ability to design, simulate, implement, and test hardware-based solutions in a real-world engineering environment.</p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Key Skills Gained</h4>
+                    <div class="tech-tags" style="margin-top: 10px;">
+                        <span>VLSI Design</span><span>Digital Circuit Design</span><span>FPGA Programming</span><span>Logic Design</span><span>Circuit Simulation</span><span>Hardware Debugging</span><span>Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PCB Internship Card -->
+            <div class="internship-card card fade-in-up delay-1">
+                <button class="details-btn" onclick="openSidePanel(this)"><i class="fa-solid fa-info-circle"></i> Details</button>
+                <h3>PCB Design & Fabrication Intern</h3>
+                <p class="internship-meta">Enthu Technology Solutions India Pvt Ltd | 16 Jun 2025 - 04 Jul 2025</p>
+                <p class="internship-desc">Assisted in PCB design, layout development, and circuit analysis for electronic systems. Worked on schematic creation, component placement, PCB fabrication processes, testing, and hardware debugging. Collaborated on optimizing circuit performance and gained practical exposure to industry-standard PCB design workflows.</p>
+                <div class="tech-tags">
+                    <span>PCB Design</span><span>Circuit Analysis</span><span>Hardware Testing</span><span>Schematic Design</span><span>Debugging</span>
+                </div>
+
+                <!-- Hidden Details Data -->
+                <div class="side-panel-data" style="display: none;">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">💼 PCB Design & Fabrication Internship</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 15px;"><strong>Enthu Technology Solutions India Pvt Ltd | 16 Jun 2025 - 04 Jul 2025</strong></p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Overview</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">During my PCB Design and Fabrication Internship, I gained hands-on experience in designing, analyzing, and developing Printed Circuit Boards (PCBs) using industry-standard design tools. The internship provided practical exposure to the complete PCB design workflow, from schematic creation to board visualization and validation.</p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Experience & Contributions</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">I worked extensively with Autodesk Eagle software to design electronic circuits and PCB layouts. The process began with creating schematic diagrams, where electronic components and connections were designed and verified. After completing the schematic design, I performed Electrical Rule Check (ERC) to identify and resolve any electrical connection errors.</p>
+                    
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">The validated schematic was then converted into a PCB board layout, where components were placed and arranged efficiently to optimize circuit performance and board space utilization. During the layout design process, Design Rule Check (DRC) was conducted to ensure that the PCB met manufacturing and design standards.</p>
+                    
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">I also gained experience in component placement, routing, board optimization, and 3D board visualization, which helped in understanding the physical appearance and structure of the PCB before fabrication. As part of the internship, I practically designed multiple PCB boards and learned the complete workflow involved in PCB development and manufacturing.</p>
+
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Technologies & Tools Used</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 1.6; margin-bottom: 15px;">
+                        <li style="margin-bottom: 10px;"><strong>🦅 Autodesk Eagle</strong> <br>Schematic Design and PCB Layout</li>
+                        <li style="margin-bottom: 10px;"><strong>⚡ ERC (Electrical Rule Check)</strong> <br>Circuit Validation</li>
+                        <li style="margin-bottom: 10px;"><strong>✅ DRC (Design Rule Check)</strong> <br>PCB Design Verification</li>
+                        <li style="margin-bottom: 10px;"><strong>👁️ 3D Board Viewer</strong> <br>PCB Visualization</li>
+                    </ul>
+
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Internship Impact</h4>
+                    <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">This internship enhanced my practical knowledge of PCB design and fabrication processes while providing real-world experience in schematic design, board layout creation, design verification, and hardware development. It strengthened my ability to design professional PCB boards suitable for electronic and embedded system applications.</p>
+                    
+                    <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-main);">Key Skills Gained</h4>
+                    <div class="tech-tags" style="margin-top: 10px;">
+                        <span>PCB Design & Layout</span><span>Schematic Capture</span><span>Component Placement</span><span>PCB Routing</span><span>ERC & DRC Verification</span><span>Manufacturing Standards</span><span>Circuit Analysis</span><span>Hardware Design</span><span>Debugging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="section-header fade-in">
+            <h2>Featured <span class="text-tan">Projects</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card card fade-in-up project-split">
+                <div class="project-info">
+                    <h3>Crop IQ</h3>
+                    <p>Crop IQ is a smart precision farming mobile application developed using Flutter and Firebase that helps farmers monitor agricultural conditions, optimize irrigation, and improve crop management through real-time insights and intelligent recommendations. 🌱</p>
+                    <div class="tech-tags">
+                        <span>Python</span><span>Machine Learning</span><span>React.js</span>
+                    </div>
+                    <div class="project-about-action">
+                        <button class="btn btn-outline" style="margin-top: 20px;" onclick="openSidePanel(this)">About Project <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <!-- Hidden content for side panel -->
+                    <div class="side-panel-data" style="display: none;">
+                        <h3 style="color: var(--primary); margin-bottom: 15px;">🌱 Crop IQ – Smart Precision Farming System</h3>
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Overview</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Crop IQ is a smart precision farming application developed to help farmers improve agricultural productivity through technology-driven insights. The application provides real-time monitoring, intelligent recommendations, and efficient farm management solutions, enabling farmers to make informed decisions and optimize resource utilization.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Problem Statement</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Traditional farming practices often depend on manual observation and experience, leading to inefficient water usage, improper fertilizer application, and reduced crop productivity. Farmers require a reliable and intelligent system that can provide real-time information and recommendations for effective farm management.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Solution</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Crop IQ offers a digital platform that assists farmers in monitoring field conditions, managing irrigation, and making data-driven agricultural decisions. By integrating modern technologies, the system promotes sustainable farming practices and enhances overall crop performance.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 15px;">Key Features</h4>
+                        <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 1.6;">
+                            <li style="margin-bottom: 15px;"><strong>🌾 Smart Crop Recommendation</strong><br>Provides suitable crop suggestions based on agricultural conditions and environmental factors.</li>
+                            <li style="margin-bottom: 15px;"><strong>💧 Intelligent Irrigation Management</strong><br>Helps farmers optimize water usage through soil moisture monitoring and irrigation recommendations.</li>
+                            <li style="margin-bottom: 15px;"><strong>🌱 Fertilizer Recommendation</strong><br>Offers nutrient management suggestions to support healthy crop growth and improve yield.</li>
+                            <li style="margin-bottom: 15px;"><strong>📊 Real-Time Farm Monitoring</strong><br>Displays important agricultural data through an interactive dashboard for better decision-making.</li>
+                            <li style="margin-bottom: 15px;"><strong>📱 User-Friendly Mobile Application</strong><br>Enables farmers to access farm information, recommendations, and alerts directly from their smartphones.</li>
+                            <li style="margin-bottom: 15px;"><strong>☁️ Cloud-Based Data Storage</strong><br>Securely stores agricultural data for continuous monitoring and future analysis.</li>
+                            <li style="margin-bottom: 15px;"><strong>🔔 Smart Alerts & Notifications</strong><br>Provides timely updates and reminders regarding farm conditions and recommended actions.</li>
+                            <li style="margin-bottom: 15px;"><strong>📈 Data-Driven Insights</strong><br>Transforms collected data into meaningful insights that help improve farm productivity and efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <img src="./assest/image 12.png" alt="Crop IQ">
+                </div>
+            </div>
+
+            <div class="project-card card fade-in-up delay-1 project-split">
+                <div class="project-info">
+                    <h3>Task Manager App</h3>
+                    <p>Task Manager is a productivity application that helps users organize, prioritize, and track daily tasks through smart scheduling, reminders, progress tracking, and an intuitive user interface.</p>
+                    <div class="tech-tags">
+                        <span>Flutter</span><span>Dart</span><span>Firebase</span>
+                    </div>
+                    <div class="project-about-action">
+                        <button class="btn btn-outline" style="margin-top: 20px;" onclick="openSidePanel(this)">About Project <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <!-- Hidden content for side panel -->
+                    <div class="side-panel-data" style="display: none;">
+                        <h3 style="color: var(--primary); margin-bottom: 15px;">📋 Task Manager – Productivity Management Application</h3>
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Overview</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Task Manager is a productivity-focused application designed to help users efficiently organize, track, and manage their daily tasks and activities. The application provides a simple and intuitive platform for planning schedules, setting priorities, and improving productivity through effective task management.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Problem Statement</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Managing daily tasks manually can often lead to missed deadlines, poor organization, and reduced productivity. Users need a centralized system to efficiently plan, monitor, and complete tasks while keeping track of important deadlines and priorities.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Solution</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Task Manager provides a digital solution that allows users to create, organize, and monitor tasks in a structured manner. The application helps improve time management, increase productivity, and ensure that important activities are completed on schedule.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 15px;">Key Features</h4>
+                        <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 1.6;">
+                            <li style="margin-bottom: 15px;"><strong>📝 Task Creation & Management</strong><br>Allows users to create, edit, update, and delete tasks easily.</li>
+                            <li style="margin-bottom: 15px;"><strong>📅 Due Date Scheduling</strong><br>Enables users to set deadlines and schedule tasks effectively.</li>
+                            <li style="margin-bottom: 15px;"><strong>🎯 Priority Management</strong><br>Categorizes tasks based on priority levels such as High, Medium, and Low.</li>
+                            <li style="margin-bottom: 15px;"><strong>✅ Task Status Tracking</strong><br>Tracks task progress with statuses like Pending, In Progress, and Completed.</li>
+                            <li style="margin-bottom: 15px;"><strong>🔔 Reminder & Notifications</strong><br>Sends timely reminders to help users stay on top of important tasks.</li>
+                            <li style="margin-bottom: 15px;"><strong>📊 Productivity Dashboard</strong><br>Provides a clear overview of pending, completed, and upcoming tasks.</li>
+                            <li style="margin-bottom: 15px;"><strong>🔍 Search & Filter Tasks</strong><br>Allows users to quickly find tasks using search and filtering options.</li>
+                            <li style="margin-bottom: 15px;"><strong>☁️ Cloud Data Synchronization</strong><br>Securely stores task data and synchronizes it across devices.</li>
+                            <li style="margin-bottom: 15px;"><strong>📱 Responsive User Interface</strong><br>Delivers a seamless and user-friendly experience across different devices.</li>
+                            <li style="margin-bottom: 15px;"><strong>📈 Progress Analytics</strong><br>Displays productivity statistics and task completion trends to help users improve efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <img src="./assest/image 14.png" alt="Task Manager App">
+                </div>
+            </div>
+
+            <div class="project-card card fade-in-up delay-2 project-split">
+                <div class="project-info">
+                    <h3>Food Recipe App</h3>
+                    <p>Recipe Finder is a smart recipe discovery application that helps users search recipes by ingredients, explore different cuisines, save favorites, and follow step-by-step cooking instructions through an intuitive mobile interface.</p>
+                    <div class="tech-tags">
+                        <span>React Native</span><span>Node.js</span><span>MongoDB</span>
+                    </div>
+                    <div class="project-about-action">
+                        <button class="btn btn-outline" style="margin-top: 20px;" onclick="openSidePanel(this)">About Project <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <!-- Hidden content for side panel -->
+                    <div class="side-panel-data" style="display: none;">
+                        <h3 style="color: var(--primary); margin-bottom: 15px;">🍳 Recipe Finder – Smart Recipe Discovery Application</h3>
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Overview</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Recipe Finder is a user-friendly mobile application designed to help users discover, explore, and prepare a variety of recipes with ease. The application allows users to search recipes based on ingredients, categories, and meal types, making cooking more convenient and enjoyable.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Problem Statement</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Many people struggle to find suitable recipes based on the ingredients available at home. Searching across multiple sources can be time-consuming and often results in difficulty planning meals efficiently.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 10px;">Solution</h4>
+                        <p style="margin-bottom: 15px; color: var(--text-muted); line-height: 1.8;">Recipe Finder provides a centralized platform where users can quickly search and discover recipes. The application simplifies meal planning by offering ingredient-based recipe suggestions, detailed cooking instructions, and nutritional information.</p>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 15px;">Key Features</h4>
+                        <ul style="list-style: none; padding: 0; color: var(--text-muted); line-height: 1.6;">
+                            <li style="margin-bottom: 15px;"><strong>🔍 Smart Recipe Search</strong><br>Allows users to search recipes by recipe name, ingredients, or keywords.</li>
+                            <li style="margin-bottom: 15px;"><strong>🥗 Ingredient-Based Recommendations</strong><br>Suggests recipes based on the ingredients available with the user.</li>
+                            <li style="margin-bottom: 15px;"><strong>🍽 Category Browsing</strong><br>Explore recipes by categories such as Breakfast, Lunch, Dinner, Snacks, and Desserts.</li>
+                            <li style="margin-bottom: 15px;"><strong>📖 Detailed Cooking Instructions</strong><br>Provides step-by-step preparation and cooking guidance.</li>
+                            <li style="margin-bottom: 15px;"><strong>❤️ Favorite Recipes</strong><br>Allows users to save and access their favorite recipes anytime.</li>
+                            <li style="margin-bottom: 15px;"><strong>⏱ Cooking Time Information</strong><br>Displays estimated preparation and cooking time for each recipe.</li>
+                            <li style="margin-bottom: 15px;"><strong>🥕 Nutritional Information</strong><br>Shows important nutritional details such as calories, protein, and carbohydrates.</li>
+                            <li style="margin-bottom: 15px;"><strong>📱 User-Friendly Interface</strong><br>Offers a clean and intuitive design for a seamless cooking experience.</li>
+                            <li style="margin-bottom: 15px;"><strong>☁️ Online Recipe Database</strong><br>Access a wide range of recipes from various cuisines and food categories.</li>
+                            <li style="margin-bottom: 15px;"><strong>🔔 Personalized Recommendations</strong><br>Suggests recipes based on user preferences and previous searches.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <img src="./assest/image 13.png" alt="Food Recipe App">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section id="achievements" class="achievements section-padding">
+        <div class="section-header fade-in">
+            <h2>Achievements & <span class="text-tan">Certifications</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="bento-grid">
+            
+            <!-- Award (Wide) -->
+            <div class="bento-card bento-wide fade-in-up" onclick="openModal('./assest/image 10.png')">
+                <div class="bento-content">
+                    <div class="bento-badge" style="background: rgba(184, 154, 126, 0.15); color: var(--primary-dark);"><i class="fa-solid fa-trophy"></i> Excellence Award</div>
+                    <h3>Placement Training Excellence Award</h3>
+                    <p>Recognized for outstanding performance, problem-solving abilities, and dedication during placement training activities.</p>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- Hackathon (Wide) -->
+            <div class="bento-card bento-wide fade-in-up delay-1" onclick="openModal('./assest/image 2.png')">
+                <div class="bento-content">
+                    <div class="bento-badge" style="background: rgba(66, 133, 244, 0.1); color: #4285F4;"><i class="fa-solid fa-code"></i> Hackathon Finalist</div>
+                    <h3>TechSprint VIBE X 1.0</h3>
+                    <p>Top 10 Finalist at Google Developer Group Hackathon.</p>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- Certification -->
+            <div class="bento-card fade-in-up" onclick="openModal('./assest/image 1.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-brands fa-linkedin"></i> Design</div>
+                    <h3>Learning Graphic Design</h3>
+                    <p>LinkedIn Learning</p>
+                    <span class="bento-date">Mar 2026</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+
+
+            <!-- Juniper Network -->
+            <div class="bento-card fade-in-up delay-2" onclick="openModal('./assest/image 4.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-network-wired"></i> Networking</div>
+                    <h3>JNCAA-Junos Associate</h3>
+                    <p>Juniper Networks / PIF</p>
+                    <span class="bento-date">2025</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- Embedded -->
+            <div class="bento-card fade-in-up" onclick="openModal('./assest/image 5.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-microchip"></i> Embedded</div>
+                    <h3>Embedded System Developer</h3>
+                    <p>AICTE / Microchip</p>
+                    <span class="bento-date">Jan - Mar 2025</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- Juniper Attendance -->
+            <div class="bento-card fade-in-up delay-1" onclick="openModal('./assest/image 6.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-network-wired"></i> Seminar</div>
+                    <h3>JNCIA-Junos Attendance</h3>
+                    <p>Juniper Education Services</p>
+                    <span class="bento-date">Apr 2025</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- PCB -->
+            <div class="bento-card fade-in-up delay-2" onclick="openModal('./assest/image 7.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-layer-group"></i> Hardware</div>
+                    <h3>PCB Design & Fabrication</h3>
+                    <p>Enthu Technology Solutions</p>
+                    <span class="bento-date">Jun - Jul 2025</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- Tech Summit -->
+            <div class="bento-card fade-in-up" onclick="openModal('./assest/image 8.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-lightbulb"></i> Summit</div>
+                    <h3>India Tech Summit</h3>
+                    <p>Innovate 2026 Hackathon</p>
+                    <span class="bento-date">Mar 2026</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+            <!-- TCS iON -->
+            <div class="bento-card fade-in-up delay-1" onclick="openModal('./assest/image 9.png')">
+                <div class="bento-content">
+                    <div class="bento-badge"><i class="fa-solid fa-briefcase"></i> Career</div>
+                    <h3>TCS iON Career Edge</h3>
+                    <p>TATA Consultancy Services</p>
+                    <span class="bento-date">Jan 2026</span>
+                </div>
+                <div class="bento-overlay">
+                    <span class="view-btn">View Certificate</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Education Section -->
+    <section id="education" class="education section-padding bg-light-alt">
+        <div class="section-header fade-in">
+            <h2>My <span class="text-tan">Education</span></h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item fade-in-right">
+                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap text-tan"></i></div>
+                <div class="timeline-content card">
+                    <div class="timeline-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 2023 - 2026</span>
+                        <span class="score">CGPA: 9.35 / 10.00</span>
+                    </div>
+                    <h3>B.E. – Electronics and Communication Engineering</h3>
+                    <h4>Paavai Engineering College(Autonomous) - Anna University</h4>
+                    <p>Currently studying Electronics and Communication Engineering and learning about electronics, programming, embedded systems.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left fade-in-left">
+                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap text-tan"></i></div>
+                <div class="timeline-content card">
+                    <div class="timeline-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 2022 - 2023</span>
+                        <span class="score">Percentage: 79.83%</span>
+                    </div>
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <h4>The Modern Academy Matric Higher Secondary School</h4>
+                    <p>Completed Higher Secondary Education with a good foundation in Mathematics, Physics, biology.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in-right">
+                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap text-tan"></i></div>
+                <div class="timeline-content card">
+                    <div class="timeline-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 2020 - 2021</span>
+                        <span class="score">Percentage: 99.99%</span>
+                    </div>
+                    <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                    <h4>The Modern Academy Matric Higher Secondary School</h4>
+                    <p>Completed Secondary Education with outstanding academic performance, building a strong base for higher studies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="section-header fade-in">
+            <h2>Let's Build Something <span class="text-tan">Amazing</span> Together</h2>
+            <div class="line mx-auto"></div>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info fade-in-left">
+                <h3>Get In Touch</h3>
+                <p>I am always open to learning, collaboration, internships, and new opportunities. Feel free to contact me if you want to connect or work together.</p>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fa-solid fa-envelope text-tan"></i></div>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:madhan.r8015@gmail.com">madhan.r8015@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fa-solid fa-location-dot text-tan"></i></div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Namakkal, Tamil Nadu</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-box"><i class="fa-solid fa-phone text-tan"></i></div>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:+918015873745">8015873745</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form card fade-in-right">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="yourname@gmail.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required placeholder="Job Opportunity">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <a href="#hero" class="footer-logo">MADHAN <span>R</span></a>
+                <p>&copy; <span id="year"></span> Madhan R. All Rights Reserved.</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/madhanr8015-arch" target="_blank" class="icon-box"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/madhan-r-642005301" target="_blank" class="icon-box"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <a href="#hero" class="scroll-top btn-primary"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Image Modal (Lightbox) -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="expandedImg">
+    </div>
+
+    <!-- Side Panel for Project Details -->
+    <div id="projectSidePanel" class="side-panel">
+        <div class="side-panel-header">
+            <h2>Project Details</h2>
+            <button class="close-panel" onclick="closeSidePanel()">&times;</button>
+        </div>
+        <div class="side-panel-content" id="spContent">
+            <!-- Dynamic content will be injected here -->
+        </div>
+    </div>
+    <div id="sidePanelOverlay" class="side-panel-overlay" onclick="closeSidePanel()"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

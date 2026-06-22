@@ -1,0 +1,185 @@
+/* Premium World-Class Animations Inspired by Apple, Stripe, Linear */
+
+/* =========================================
+   Base Animation Classes (Triggered via JS)
+========================================= */
+
+/* Hide elements initially before they enter the viewport */
+.reveal-fade-up,
+.reveal-fade-left,
+.reveal-fade-right,
+.reveal-scale-up,
+.reveal-blur-in {
+    opacity: 0;
+    will-change: transform, opacity, filter;
+}
+
+/* 1. Hero Section (Scale + Fade Up) */
+.reveal-scale-up {
+    transform: translateY(30px) scale(0.95);
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.8s ease-out;
+}
+.reveal-scale-up.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* 2. Slide from Left / Right */
+.reveal-fade-left {
+    transform: translateX(-40px);
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.8s ease-out;
+}
+.reveal-fade-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-fade-right {
+    transform: translateX(40px);
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.8s ease-out;
+}
+.reveal-fade-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* 3. Simple Fade Up (Projects, Skills, Contact) */
+.reveal-fade-up {
+    transform: translateY(40px);
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.8s ease-out;
+}
+.reveal-fade-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 4. Glassmorphism / Blur Fade */
+.reveal-blur-in {
+    filter: blur(10px);
+    transform: translateY(20px);
+    transition: filter 1s ease-out, opacity 1s ease-out, transform 1s ease-out;
+}
+.reveal-blur-in.active {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+/* =========================================
+   Stagger Delays for Grid Elements
+========================================= */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+.delay-600 { transition-delay: 600ms; }
+
+/* =========================================
+   Micro-Interactions (Hover States)
+========================================= */
+
+/* Premium Button Hover */
+.btn {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+.btn::after {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 300%; height: 300%;
+    background: rgba(255,255,255,0.1);
+    transform: translate(-50%, -50%) scale(0);
+    border-radius: 50%;
+    transition: transform 0.6s ease-out;
+}
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+.btn:hover::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Card Elevations */
+.card, .bento-card, .project-card, .service-item {
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card:hover, .bento-card:hover, .project-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.02);
+}
+
+/* Icon Rotations */
+.icon-box i, .service-item i, .bento-badge i {
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.card:hover .icon-box i, .service-item:hover i, .bento-card:hover .bento-badge i {
+    transform: rotate(8deg) scale(1.1);
+}
+
+/* Navbar Glassmorphism */
+.navbar.scrolled {
+    background: rgba(253, 251, 247, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Timeline Animation */
+.timeline-line {
+    transform-origin: top;
+    transform: scaleY(0);
+    transition: transform 1.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.timeline.active .timeline-line {
+    transform: scaleY(1);
+}
+
+/* Soft Gradient Backgrounds for premium feel */
+.hero {
+    position: relative;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -20%; left: -10%;
+    width: 60%; height: 60%;
+    background: radial-gradient(circle, rgba(184, 154, 126, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: -1;
+    animation: float 15s ease-in-out infinite alternate;
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 10%; right: -10%;
+    width: 50%; height: 50%;
+    background: radial-gradient(circle, rgba(184, 154, 126, 0.05) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: -1;
+    animation: float 20s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes float {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(30px, 50px); }
+}
+
+/* Remove old fade-in classes to avoid conflicts */
+.fade-in, .fade-in-up, .fade-in-left, .fade-in-right {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Soft blink animation */
+@keyframes blinkSoft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+.blink-soft {
+    animation: blinkSoft 2.5s ease-in-out infinite;
+}
